@@ -1,16 +1,34 @@
-## Hi there 👋
+# Olá! Eu sou San Francisco Costa Damascena 👋
 
-<!--
-**SanFranciscoCostaDamascena/SanFranciscoCostaDamascena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor de sites, apps e automações** — Brasília, DF, Brasil 🇧🇷
 
-Here are some ideas to get you started:
+Construo soluções web práticas para o mercado brasileiro, com foco em performance, SEO, acessibilidade e código testado.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu faço
+
+- 🌐 **Sites e landing pages** responsivos (HTML, CSS e JavaScript)
+- 📱 **Apps e ferramentas web** simples e úteis
+- 🤖 **Automações** com Python para tarefas repetitivas
+- 🔍 **SEO e acessibilidade** desde o início do projeto
+
+## Stack
+
+`Python` · `HTML5` · `CSS3` · `JavaScript` · `Git` · `GitHub Actions` · `unittest`
+
+## Projeto em destaque
+
+### [sam-deals-toolkit](https://github.com/SanFranciscoCostaDamascena/sam-deals-toolkit)
+
+Biblioteca open source (MIT) com utilitários para sites/apps brasileiros:
+
+- Formatação de preços em BRL e cálculo de descontos
+- Validadores/formatadores de CEP, telefone e e-mail
+- Slug, paginação e busca sem acento
+- Gerador de meta tags/SEO e checklists de acessibilidade/performance
+- Templates HTML/CSS/JS responsivos e acessíveis
+- Testes automatizados e CI no GitHub Actions (Python 3.10–3.12)
+
+## Contato
+
+- 🔗 Links e canais: [beacons.ai/samachadinhosverificados](https://beacons.ai/samachadinhosverificados)
+- 💬 Para projetos e colaborações, use os canais públicos do link acima.
