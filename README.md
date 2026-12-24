@@ -17,7 +17,7 @@ Construo soluções web práticas para o mercado brasileiro, com foco em perform
 
 ## Projeto em destaque
 
-### [sam-deals-toolkit](https://github.com/SanFranciscoCostaDamascena/sam-deals-toolkit)
+### [commerce-toolkit](https://github.com/SanFranciscoCostaDamascena/commerce-toolkit)
 
 Biblioteca open source (MIT) com utilitários para sites/apps brasileiros:
 
